@@ -26,7 +26,7 @@
 
 ## ⚡ Impact at Work
 
-- ⏱️ Built a **Python (Pandas) pipeline** that cut trade-data cleaning from **2-3 days to a 3-4 hours**
+- ⏱️ Automated trade-data cleaning, cutting prep time for a standard market file from **3-4 days to about 1 day** *(my estimate)*
 - 🧾 Designed it **audit-first**: untouched raw backup + row-level change log, so every edit can be traced
 - 🏷️ Automated de-duplication, name standardisation and product classification, so totals roll up correctly
 
@@ -65,5 +65,5 @@
 💬 Happy to talk credit risk, financial analytics and data: reach me on **[LinkedIn](https://www.linkedin.com/in/rahulbhagat29)**.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Every_number_here_traces_back_to_code-8B5CF6?style=flat-square" alt="Every number here traces back to code" />
+  <img src="https://img.shields.io/badge/Every_project_number_traces_back_to_code-8B5CF6?style=flat-square" alt="Every project number traces back to code" />
 </p>
